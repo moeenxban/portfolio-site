@@ -1,12 +1,13 @@
 import { motion } from 'framer-motion';
 import { portfolioData } from '../data/portfolioData';
-import { FaBrain, FaDatabase, FaEye, FaServer } from 'react-icons/fa';
+import { FaBrain, FaDatabase, FaEye, FaServer, FaVolumeUp } from 'react-icons/fa';
 
 const getIcon = (category: string) => {
   switch (category) {
+    case 'voiceAI': return <FaVolumeUp size={24} />;
     case 'agenticAI': return <FaBrain size={24} />;
     case 'rag': return <FaDatabase size={24} />;
-    case 'computerVision': return <FaEye size={24} />;
+    case 'deepLearningCV': return <FaEye size={24} />;
     default: return <FaServer size={24} />;
   }
 };
