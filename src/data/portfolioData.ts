@@ -1,6 +1,6 @@
 export const portfolioData = {
   name: "Syed Ghulam Moeen Ud Din Shah Banoori",
-  title: "Voice Agent Engineer | Conversational AI & RAG Specialist",
+  title: "AI Engineer | Conversational AI & RAG Specialist",
   location: "Peshawar, Pakistan",
   email: "banoorimoeen@gmail.com",
   linkedin: "https://linkedin.com/in/syed-ghulam-moeen-ud-din-banoori",
